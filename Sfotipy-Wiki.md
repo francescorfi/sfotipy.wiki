@@ -4,4 +4,4 @@ This repo and all its contents are used for training purposes only. No real code
 
 ## Development team
 The team behind this project is composed of:
-* @francescorfi
+* [@francescorfi](https://github.com/francescorfi/)
